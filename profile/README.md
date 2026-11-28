@@ -68,8 +68,8 @@ We believe open music tooling works best when upstream papers, open datasets, an
 
 ---
 
-## Products by eleMusic Inc.
+## Ecosystem Links
 
-- **[elemusic.studio](https://elemusic.studio)** - 100% free, open-source, zero-AI browser MIDI workstation & sheet music converter (`MIT`).
-- **[eleMusic Studio](https://elemusiclabs.com)** ([Sign In](https://studio.elemusiclabs.com)) - Full 48 kHz studio song production, custom vocals, brand jingles, clean style parodies, and score-conditioned arrangements.
-- **[elemusic.fm](https://elemusic.fm)** - Calm, licensing-clean multi-room background music streaming for healthcare clinics, dental practices, spas, and workplaces.
+- **Free Browser MIDI & Sheet Music Workstation (`MIT`):** [elemusic.studio](https://elemusic.studio)
+- **Hugging Face Hub & Open Collection:** [huggingface.co/elemusic](https://huggingface.co/elemusic) · [Collection](https://huggingface.co/collections/elemusic/elemusic-open-music-mir-and-yue2-tools-6b0a53fa62edc30a0fe65ec8)
+- **eleMusic Studio & Streaming:** [studio.elemusiclabs.com](https://studio.elemusiclabs.com) · [elemusic.fm](https://elemusic.fm)
