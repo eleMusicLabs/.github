@@ -23,8 +23,8 @@
 |---|---|---|---|---|
 | **[elemusic-studio-mcp](https://github.com/eleMusicLabs/elemusic-studio-mcp)** | `MIT` Connector + OAuth 2.1 Remote MCP | Streamable HTTP, OAuth 2.1 + PKCE, MCP Apps | [Setup Guide](https://create.elemusiclabs.com/mcp-setup) · [33 Tools](https://elemusiclabs.com/mcp/) · [npm `@elemusic/mcp`](https://www.npmjs.com/package/@elemusic/mcp) · [Glama](https://glama.ai/mcp/connectors/com.elemusiclabs/mcp) · [DOI `10.5281/zenodo.25079226`](https://doi.org/10.5281/zenodo.25079226) | Official **eleMusic Create** Remote MCP connector (`https://create.elemusiclabs.com/mcp`, Official MCP Registry `com.elemusiclabs/mcp`) for Claude, ChatGPT, Gemini, Copilot, VS Code, Cursor, and Antigravity: original songs, 2 to 16-track albums, on-device PDF/audio import, and 5-track `480 PPQ` DAW `.mid` export |
 | **[eleMusic-free-midi-studio](https://github.com/eleMusicLabs/eleMusic-free-midi-studio)** | `MIT` (Zero Login, Zero AI) | JS, VexFlow 4.2, PDF.js, Web Audio, FastAPI | [elemusic.studio](https://elemusic.studio) · [PDF to MIDI](https://elemusic.studio/pdf-sheet-music-to-midi) · [Photo to MusicXML](https://elemusic.studio/sheet-music-photo-to-musicxml) · [MIDI Editor](https://elemusic.studio/online-midi-editor) · [MusicXML Viewer](https://elemusic.studio/musicxml-viewer) · [Ringtone Maker](https://elemusic.studio/free-ringtone-maker) · [HF Space](https://huggingface.co/spaces/elemusic/eleMusic-free-midi-studio) · [DOI `10.5281/zenodo.25079230`](https://doi.org/10.5281/zenodo.25079230) | Deterministic multi-track browser MIDI sequencer, Double-Bar Piano Grand Staff editor, client-side scanned-PDF & photo OMR, and `.midi` / Vector PDF / MusicXML 4.0 exporter |
-| **[elemusic-melodia](https://github.com/eleMusicLabs/elemusic-melodia)** | `Apache-2.0` | Python, NumPy, SciPy | [HF Card](https://huggingface.co/elemusic/elemusic-melodia-v1) · [DOI `10.5281/zenodo.25079220`](https://doi.org/10.5281/zenodo.25079220) | Clean-room, AGPL-free implementation of Salamon & Gomez (2012) predominant-melody `f0` contour extraction (`r = 0.9767`, `42.3x` real-time, `0` weights) |
-| **[elemusic-voicedetect](https://github.com/eleMusicLabs/elemusic-voicedetect)** | `Apache-2.0` | PyTorch, Safetensors | [HF Weights (`6.38 MiB`)](https://huggingface.co/elemusic/elemusic-voicedetect-v1) · [DOI `10.5281/zenodo.25079222`](https://doi.org/10.5281/zenodo.25079222) | AudioSet-free 2D ResSE + Attentive Pooling vocal & speech bleed detector trained from scratch on `CC BY 4.0` / `CC0` audio (`0.9467` ROC-AUC, `0.0000` solo-lead FPR) |
+| **[elemusic-melodia](https://github.com/eleMusicLabs/elemusic-melodia)** | `Apache-2.0` | Python, NumPy, SciPy | [PyPI `elemusic-melodia`](https://pypi.org/project/elemusic-melodia/) · [HF Card](https://huggingface.co/elemusic/elemusic-melodia-v1) · [DOI `10.5281/zenodo.25079220`](https://doi.org/10.5281/zenodo.25079220) | Clean-room, AGPL-free implementation of Salamon & Gomez (2012) predominant-melody `f0` contour extraction (`r = 0.9767`, `42.3x` real-time, `0` weights) |
+| **[elemusic-voicedetect](https://github.com/eleMusicLabs/elemusic-voicedetect)** | `Apache-2.0` | PyTorch, Safetensors | [PyPI `elemusic-voicedetect`](https://pypi.org/project/elemusic-voicedetect/) · [HF Weights (`6.38 MiB`)](https://huggingface.co/elemusic/elemusic-voicedetect-v1) · [DOI `10.5281/zenodo.25079222`](https://doi.org/10.5281/zenodo.25079222) | AudioSet-free 2D ResSE + Attentive Pooling vocal & speech bleed detector trained from scratch on `CC BY 4.0` / `CC0` audio (`0.9467` ROC-AUC, `0.0000` solo-lead FPR) |
 | **[eleMusic.fm Public Streaming API](https://elemusic.fm/developers)** | Zero-Key Public OpenAPI 3.1 | REST, OpenAPI 3.1, Google Cast, OBS Embeds | [elemusic.fm](https://elemusic.fm) · [Swagger UI](https://elemusic.fm/api-docs) | Public & commercial-venue streaming library of Featured Originals and 8 continuous 24/7 genre stations with embeddable web/OBS players and `elemusic.fm/openapi.json` |
 | **Open Research Adapters & Trainers** | `Apache-2.0` / `CC BY-NC 4.0` | PyTorch, Safetensors | [KTO Trainer Card](https://huggingface.co/elemusic/yue2-sft-kto-trainer) · [HF Collection](https://huggingface.co/collections/elemusic/elemusic-open-music-mir-and-yue2-tools-6b0a53fa62edc30a0fe65ec8) | Cadence-preserving KTO LoRA trainer and non-commercial research adapters trained strictly on pre-1900 `CC0` / Public-Domain scores |
 
@@ -53,7 +53,7 @@ Or add `https://create.elemusiclabs.com/mcp` in **Claude Settings -> Connectors*
 ### 2. Predominant-Melody Pitch Extraction (`elemusic-melodia`, Apache-2.0)
 
 ```bash
-pip install git+https://github.com/eleMusicLabs/elemusic-melodia.git
+pip install elemusic-melodia
 ```
 
 ```python
@@ -66,7 +66,7 @@ pitch_hz, confidence = melodia.extract_predominant_f0(audio_44k, sr=44100, guess
 ### 3. Vocal & Speech Bleed Detection (`elemusic-voicedetect`, Apache-2.0)
 
 ```bash
-pip install git+https://github.com/eleMusicLabs/elemusic-voicedetect.git
+pip install elemusic-voicedetect
 ```
 
 ```python
