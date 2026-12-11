@@ -1,32 +1,51 @@
 <p align="left">
-  <img src="https://raw.githubusercontent.com/eleMusicLabs/.github/main/assets/logo-512.png" width="52" height="52" alt="eleMusic Labs logo" align="left" style="margin-right: 14px;" />
-  <strong>eleMusic Labs</strong><br/>
-  Open-source browser MIDI &amp; sheet music tools, Apache-2.0 Music Information Retrieval (MIR) libraries, and symbolic + audio music research.
+  <img src="https://raw.githubusercontent.com/eleMusicLabs/.github/main/assets/logo-512.png" width="52" height="52" alt="eleMusic Labs logo" align="left" />
+  <strong>eleMusic Labs (eleMusic Inc.)</strong><br/>
+  Multi-track music &amp; DAW MIDI Remote MCP tools, open-source browser sheet-music &amp; MIDI workstations, Apache-2.0 Music Information Retrieval (MIR) libraries, and public streaming APIs.
 </p>
 
 <br clear="left"/>
 
-[![Browser MIDI Studio](https://img.shields.io/badge/Browser_MIDI_Studio-elemusic.studio-2563eb?style=flat-square)](https://elemusic.studio)
-[![Hugging Face Hub](https://img.shields.io/badge/Hugging_Face-@elemusic-f59e0b?style=flat-square)](https://huggingface.co/elemusic)
-[![HF Collection](https://img.shields.io/badge/HF_Collection-Open_Music_%26_MIR-eab308?style=flat-square)](https://huggingface.co/collections/elemusic/elemusic-open-music-mir-and-yue2-tools-6b0a53fa62edc30a0fe65ec8)
+[![eleMusic Labs](https://img.shields.io/badge/eleMusic_Labs-elemusiclabs.com-a94027?style=flat-square)](https://elemusiclabs.com)
+[![Remote MCP](https://img.shields.io/badge/Remote_MCP-create.elemusiclabs.com%2Fmcp-1e2420?style=flat-square)](https://create.elemusiclabs.com/mcp-setup)
+[![Free MIDI Studio](https://img.shields.io/badge/Free_MIDI_Studio-elemusic.studio-2563eb?style=flat-square)](https://elemusic.studio)
+[![eleMusic.fm](https://img.shields.io/badge/Stream_%26_OpenAPI-elemusic.fm-0f766e?style=flat-square)](https://elemusic.fm/developers)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-@elemusic-f59e0b?style=flat-square)](https://huggingface.co/elemusic)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-eleMusic-0a66c2?style=flat-square)](https://www.linkedin.com/company/elemusic)
 
 ---
 
-## Open-Source Software & Research Catalog
+## Ecosystem, MCP & Open-Source Catalog
 
-| Project | License | Stack | Links | Summary |
+| Project / Surface | License / Access | Stack | Links | Summary |
 |---|---|---|---|---|
-| **[eleMusic-free-midi-studio](https://github.com/eleMusicLabs/eleMusic-free-midi-studio)** | `MIT` | JS, VexFlow 4.2, PDF.js, Web Audio, FastAPI | [elemusic.studio](https://elemusic.studio) · [HF Space](https://huggingface.co/spaces/elemusic/eleMusic-free-midi-studio) | Deterministic multi-track browser MIDI sequencer, Double-Bar Piano Grand Staff editor, client-side scanned-PDF OMR, and `.midi` / Vector PDF / MusicXML 4.0 exporter |
+| **[elemusic-studio-mcp](https://github.com/eleMusicLabs/elemusic-studio-mcp)** | `MIT` Connector + OAuth 2.1 Remote MCP | Streamable HTTP, OAuth 2.1 + PKCE, MCP Apps | [Setup Guide](https://create.elemusiclabs.com/mcp-setup) · [33 Tools](https://elemusiclabs.com/mcp/) | Official **eleMusic Create** Remote MCP connector (`https://create.elemusiclabs.com/mcp`) for Claude, ChatGPT, Gemini, Copilot, VS Code, Cursor, and Antigravity: original songs, 2 to 16-track albums, on-device PDF/audio import, and 5-track `480 PPQ` DAW `.mid` export |
+| **[eleMusic-free-midi-studio](https://github.com/eleMusicLabs/eleMusic-free-midi-studio)** | `MIT` (Zero Login, Zero AI) | JS, VexFlow 4.2, PDF.js, Web Audio, FastAPI | [elemusic.studio](https://elemusic.studio) · [HF Space](https://huggingface.co/spaces/elemusic/eleMusic-free-midi-studio) | Deterministic multi-track browser MIDI sequencer, Double-Bar Piano Grand Staff editor, client-side scanned-PDF & photo OMR, and `.midi` / Vector PDF / MusicXML 4.0 exporter |
 | **[elemusic-melodia](https://github.com/eleMusicLabs/elemusic-melodia)** | `Apache-2.0` | Python, NumPy, SciPy | [HF Card](https://huggingface.co/elemusic/elemusic-melodia-v1) | Clean-room, AGPL-free implementation of Salamon & Gomez (2012) predominant-melody `f0` contour extraction (`r = 0.9767`, `42.3x` real-time, `0` weights) |
 | **[elemusic-voicedetect](https://github.com/eleMusicLabs/elemusic-voicedetect)** | `Apache-2.0` | PyTorch, Safetensors | [HF Weights (`6.38 MiB`)](https://huggingface.co/elemusic/elemusic-voicedetect-v1) | AudioSet-free 2D ResSE + Attentive Pooling vocal & speech bleed detector trained from scratch on `CC BY 4.0` / `CC0` audio (`0.9467` ROC-AUC, `0.0000` solo-lead FPR) |
-| **[yue2-sft-kto-trainer](https://github.com/eleMusicLabs/yue2-sft-kto-trainer)** | `Apache-2.0` | PyTorch, Safetensors | [HF Card](https://huggingface.co/elemusic/yue2-sft-kto-trainer) | Rejection-sampling SFT-warmup + cadence-preserving (`MUSIC_END`) KTO LoRA trainer & CUDA-graph-safe semantic delta loader for `m-a-p/YuE2-3B` |
-| **YuE2-3B Research LoRAs** | `CC BY-NC 4.0` | Safetensors (`YuE2-3B`) | [kto-v3 (Rank-32)](https://huggingface.co/elemusic/YuE2-3B-elemusic-kto-v3) · [lead-v1 (Rank-16)](https://huggingface.co/elemusic/YuE2-3B-elemusic-lead-v1) | Non-commercial research adapters trained strictly on pre-1900 `CC0` / Public-Domain scores to reduce vocal bleed and runaway `360s` truncations |
+| **[eleMusic.fm Public Streaming API](https://elemusic.fm/developers)** | Zero-Key Public OpenAPI 3.1 | REST, OpenAPI 3.1, Google Cast, OBS Embeds | [elemusic.fm](https://elemusic.fm) · [Swagger UI](https://elemusic.fm/api-docs) | Public & commercial-venue streaming library of Featured Originals and 8 continuous 24/7 genre stations with embeddable web/OBS players and `elemusic.fm/openapi.json` |
+| **Open Research Adapters & Trainers** | `Apache-2.0` / `CC BY-NC 4.0` | PyTorch, Safetensors | [KTO Trainer Card](https://huggingface.co/elemusic/yue2-sft-kto-trainer) · [HF Collection](https://huggingface.co/collections/elemusic/elemusic-open-music-mir-and-yue2-tools-6b0a53fa62edc30a0fe65ec8) | Cadence-preserving KTO LoRA trainer and non-commercial research adapters trained strictly on pre-1900 `CC0` / Public-Domain scores |
 
 ---
 
 ## Quickstarts
 
-### 1. Predominant-Melody Pitch Extraction (`elemusic-melodia`, Apache-2.0)
+### 1. Connect eleMusic Create Remote MCP (`Claude`, `ChatGPT`, `Gemini`, `VS Code`, `Cursor`)
+
+```bash
+# Claude Code CLI
+claude mcp add --transport http elemusic https://create.elemusiclabs.com/mcp
+
+# OpenAI Codex CLI
+codex mcp add elemusic --url https://create.elemusiclabs.com/mcp
+
+# Google Gemini CLI
+gemini mcp add --transport http elemusic https://create.elemusiclabs.com/mcp
+```
+
+Or add `https://create.elemusiclabs.com/mcp` in **Claude Settings -> Connectors** or **ChatGPT Settings -> Apps & Connectors** ([visual setup guide](https://create.elemusiclabs.com/mcp-setup)).
+
+### 2. Predominant-Melody Pitch Extraction (`elemusic-melodia`, Apache-2.0)
 
 ```bash
 pip install git+https://github.com/eleMusicLabs/elemusic-melodia.git
@@ -39,7 +58,7 @@ import elemusic_melodia as melodia
 pitch_hz, confidence = melodia.extract_predominant_f0(audio_44k, sr=44100, guessUnvoiced=False)
 ```
 
-### 2. Vocal & Speech Bleed Detection (`elemusic-voicedetect`, Apache-2.0)
+### 3. Vocal & Speech Bleed Detection (`elemusic-voicedetect`, Apache-2.0)
 
 ```bash
 pip install git+https://github.com/eleMusicLabs/elemusic-voicedetect.git
@@ -60,4 +79,4 @@ with torch.no_grad():
 
 - **Algorithms & Notation:** Justin Salamon & Emilia Gomez (*IEEE TASLP*, 2012), David Robinson (*ReplayGain 1.0*, 2001), **VexFlow** (`MIT`), **Mozilla PDF.js** (`Apache-2.0`), and **Steinberg Bravura SMuFL** (`OFL-1.1`).
 - **Open Audio & Score Corpora:** **VocalSet v1.1** (Wilkins et al., ISMIR 2018, `CC BY 4.0`), **LibriSpeech** (Panayotov et al., ICASSP 2015, `CC BY 4.0`), **Deezer Spleeter** (`MIT`), **OpenScore** Quartets & Lieder (`CC0-1.0`), and **VSCO 2 CE / VCSL / Karoryfer** (`CC0-1.0`).
-- **YuE2 Research Community:** **HKGAI / HKUST / Multimodal Art Projection (`m-a-p/YuE2-3B`)**, plus **`@stevensu`** and **`@Mothersuperior`** for early community `YuE2` LoRA experimentation.
+- **Corporate & Official Links:** Operated by **eleMusic Inc.** (Delaware C-Corp, Sacramento, CA) · [elemusiclabs.com](https://elemusiclabs.com) · [create.elemusiclabs.com](https://create.elemusiclabs.com/login) · [elemusic.studio](https://elemusic.studio) · [elemusic.fm](https://elemusic.fm) · [LinkedIn](https://www.linkedin.com/company/elemusic) · [YouTube](https://www.youtube.com/@elemusiclabs)
