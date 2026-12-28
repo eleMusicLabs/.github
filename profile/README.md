@@ -1,10 +1,14 @@
 <p align="left">
   <img src="https://raw.githubusercontent.com/eleMusicLabs/.github/main/assets/logo-512.png" width="52" height="52" alt="eleMusic Labs logo" align="left" />
-  <strong>eleMusic Labs (eleMusic Inc.)</strong><br/>
-  Turn a prompt into editable multitrack MIDI and synchronized WAV stems with eleMusic Create. Explore our open-source browser workstations, Apache-2.0 music information retrieval libraries and public streaming APIs.
+  <strong>eleMusic: Technology for Musicians</strong><br/>
+  We build tools for musicians who want to learn a part, arrange a song or share original music. On GitHub you’ll find our open-source score editor, MIDI tools, audio analysis libraries and streaming API.
 </p>
 
 <br clear="left"/>
+
+[Edit MIDI and sheet music for free](https://elemusic.studio/) · [Write a song in eleMusic Create](https://create.elemusiclabs.com/login) · [Stream original music](https://elemusic.fm/)
+
+What changes when the same melody moves from one genre to another? [Hear six arrangements and explore custom song covers](https://elemusiclabs.com/custom-covers/#listen), including [instrumental covers](https://elemusiclabs.com/custom-instrumental-covers/).
 
 [![eleMusic Labs](https://img.shields.io/badge/eleMusic_Labs-elemusiclabs.com-a94027?style=flat-square)](https://elemusiclabs.com)
 [![Remote MCP](https://img.shields.io/badge/Remote_MCP-create.elemusiclabs.com%2Fmcp-1e2420?style=flat-square)](https://create.elemusiclabs.com/mcp-setup)
