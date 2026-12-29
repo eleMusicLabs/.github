@@ -8,6 +8,8 @@
 
 [Edit MIDI and sheet music for free](https://elemusic.studio/) · [Write a song in eleMusic Create](https://create.elemusiclabs.com/login) · [Stream original music](https://elemusic.fm/)
 
+[Join the eleMusic Discord (18+)](https://elemusic.io/discord) to play ear games, trade feedback on original songs and tell us what to build next.
+
 What changes when the same melody moves from one genre to another? [Hear six arrangements and explore custom song covers](https://elemusiclabs.com/custom-covers/#listen), including [instrumental covers](https://elemusiclabs.com/custom-instrumental-covers/).
 
 [![eleMusic Labs](https://img.shields.io/badge/eleMusic_Labs-elemusiclabs.com-a94027?style=flat-square)](https://elemusiclabs.com)
