@@ -6,6 +6,8 @@
 
 <br clear="left"/>
 
+Looking for [eleMusic MCP](https://elemusiclabs.com/mcp/)? **[Set up eleMusic Create in ChatGPT or Claude](https://create.elemusiclabs.com/mcp-setup)**. We build the connector at eleMusic Labs and [eleMusic Inc.](https://elemusic.io/mcp) publishes it.
+
 [Edit MIDI and sheet music for free](https://elemusic.studio/) · [Write a song in eleMusic Create](https://create.elemusiclabs.com/login) · [Stream original music](https://elemusic.fm/)
 
 [Join the eleMusic Discord (18+)](https://elemusic.io/discord) to play ear games, trade feedback on original songs and tell us what to build next.
@@ -39,6 +41,17 @@ What changes when the same melody moves from one genre to another? [Hear six arr
 
 ### 1. Connect eleMusic Create Remote MCP (`Claude`, `ChatGPT`, `Gemini`, `VS Code`, `Cursor`)
 
+For web chat, use **eleMusic Create** with `https://create.elemusiclabs.com/mcp` and **OAuth**. Sign in to Create and review access yourself.
+
+- For **[ChatGPT](https://create.elemusiclabs.com/mcp-setup#chatgpt)**, sign in on a desktop browser. Open **Plugins → Add or + → Add custom MCP server** in the sidebar. From **Settings → Plugins**, choose **Browse directory** first. Review the warning and select **Create as a plugin** if you trust the server. Choose **Continue to eleMusic Create** when offered.
+- For **[Claude](https://create.elemusiclabs.com/mcp-setup#claude)**, choose **Add to Claude**, check the server address and select **Continue**. Keep the detected OAuth settings, then select **Confirm and add → Connect**.
+
+Already added it? [Finish connecting your existing plugin](https://elemusiclabs.com/mcp/#q-find-elemusic). Select eleMusic Create in a new chat and ask for a free check.
+
+> Call only `elemusic_account_status` from eleMusic Create. Tell me only whether it worked. Spend no credits.
+
+For command-line clients, use the command for your assistant.
+
 ```bash
 # Claude Code CLI
 claude mcp add --transport http elemusic https://create.elemusiclabs.com/mcp
@@ -50,8 +63,6 @@ codex mcp add elemusic --url https://create.elemusiclabs.com/mcp
 gemini mcp add --transport http elemusic https://create.elemusiclabs.com/mcp
 gemini extensions install https://github.com/eleMusicLabs/elemusic-studio-mcp
 ```
-
-Or add `https://create.elemusiclabs.com/mcp` in **Claude Settings -> Connectors** or **ChatGPT Settings -> Apps & Connectors** ([visual setup guide](https://create.elemusiclabs.com/mcp-setup)).
 
 #### How do I turn a prompt into MIDI and WAV stems?
 
